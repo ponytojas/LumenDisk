@@ -1,0 +1,10 @@
+# SwiftPM build output, including the packaged app and the scripts' scratch builds
+.build/
+
+# Xcode, when the package is opened there
+xcuserdata/
+*.xcuserstate
+DerivedData/
+
+# macOS
+.DS_Store

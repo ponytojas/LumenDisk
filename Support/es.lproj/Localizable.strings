@@ -1,0 +1,482 @@
+/* LumenDisk — español (España). Las claves son el texto en inglés del código. */
+
+/* General: palabras y acciones que se repiten en toda la app */
+"LumenDisk" = "LumenDisk";
+"OK" = "Aceptar";
+"Cancel" = "Cancelar";
+"Open" = "Abrir";
+"Stop" = "Detener";
+"Back" = "Atrás";
+"Update" = "Actualizar";
+"Refresh" = "Actualizar";
+"Remove" = "Eliminar";
+"Review" = "Revisar";
+"Move to Bin" = "Trasladar a la Papelera";
+"Open Bin" = "Abrir la Papelera";
+"Show in Finder" = "Mostrar en el Finder";
+"Show in Disk Map" = "Mostrar en el mapa del disco";
+"Quick Look" = "Vista rápida";
+"Copy Path" = "Copiar ruta";
+"Choose Folder…" = "Elegir carpeta…";
+"Scan Home" = "Analizar la carpeta de inicio";
+"Find Duplicates" = "Buscar duplicados";
+"Select %@" = "Seleccionar %@";
+"Startup Disk" = "Disco de arranque";
+"Home" = "Carpeta de inicio";
+"Size" = "Tamaño";
+"Day" = "Día";
+"—" = "—";
+"1 item" = "1 elemento";
+"%lld items" = "%lld elementos";
+"%@ items" = "%@ elementos";
+"%@ files" = "%@ archivos";
+"%@ free of %@" = "%@ libres de %@";
+"It may be in use or protected by macOS." = "Puede que esté en uso o protegido por macOS.";
+
+/* Secciones de la app */
+"Overview" = "Resumen";
+"Disk Map" = "Mapa del disco";
+"Large Files" = "Archivos grandes";
+"Duplicates" = "Duplicados";
+"Cleanup" = "Limpieza";
+"Apps" = "Apps";
+
+/* Menús */
+"Open Folder…" = "Abrir carpeta…";
+"Scan" = "Analizar";
+"Scan Again from Scratch" = "Volver a analizar desde cero";
+"Go" = "Ir";
+
+/* Barra de herramientas y selector de carpeta */
+"Back to the enclosing folder" = "Volver a la carpeta contenedora";
+"Stop updating" = "Detener la actualización";
+"Stop scanning" = "Detener el análisis";
+"Read again the folders that changed since this scan" = "Volver a leer las carpetas que han cambiado desde este análisis";
+"Open Folder" = "Abrir carpeta";
+"Choose a folder to scan" = "Elige una carpeta para analizarla";
+
+/* Barra lateral */
+"Locations" = "Ubicaciones";
+"Downloads" = "Descargas";
+"Applications" = "Aplicaciones";
+"Tools" = "Herramientas";
+"Current Scan" = "Análisis actual";
+"Items" = "Elementos";
+"Collapsed folders" = "Carpetas contraídas";
+"Dependency and build folders are measured but not listed item by item." = "Las carpetas de dependencias y de compilación se miden, pero no se listan elemento a elemento.";
+"Scanned" = "Analizado";
+"Results are kept, also between launches. Update them with ⌘R." = "Los resultados se conservan, también al cerrar la app. Actualízalos con ⌘R.";
+"Not readable" = "No legibles";
+"Grant Full Disk Access…" = "Conceder acceso total al disco…";
+"macOS hides some folders from apps until you allow it." = "macOS oculta algunas carpetas a las apps hasta que lo permites.";
+"Forget This Scan" = "Olvidar este análisis";
+"Show the scan in memory. Update it with ⌘R." = "Mostrar el análisis en memoria. Actualízalo con ⌘R.";
+"Open the scan saved %@." = "Abrir el análisis guardado %@.";
+"Scan %@" = "Analizar %@";
+"%@ of it purgeable" = "De ellos, %@ purgables";
+"Space macOS frees on demand, such as local snapshots. It is already counted as free." = "Espacio que macOS libera cuando hace falta, como las instantáneas locales. Ya está contado como libre.";
+
+/* Bienvenida y análisis en curso */
+"See where your space went" = "Descubre adónde ha ido tu espacio";
+"Scan a disk or a folder to map what fills it. Scanning only reads." = "Analiza un disco o una carpeta para ver en un mapa qué lo llena. El análisis solo lee.";
+"Scan Startup Disk" = "Analizar el disco de arranque";
+"Or look for caches and build files to clean up" = "O busca cachés y archivos de compilación que limpiar";
+"Scans from earlier are in the sidebar." = "Los análisis anteriores están en la barra lateral.";
+"Mapping %@" = "Creando el mapa de %@";
+"Files" = "Archivos";
+"Folders" = "Carpetas";
+"Items that could not be read" = "Elementos que no se han podido leer";
+"Opening the saved scan of %@…" = "Abriendo el análisis guardado de %@…";
+"Scan a folder first" = "Analiza antes una carpeta";
+"Updating %@" = "Actualizando %@";
+"%@ is up to date" = "%@ está al día";
+"Reading what changed…" = "Leyendo lo que ha cambiado…";
+"Reading 1 changed folder…" = "Leyendo 1 carpeta modificada…";
+"Reading %@ changed folders…" = "Leyendo %@ carpetas modificadas…";
+"Nothing changed" = "No ha cambiado nada";
+"1 folder read again" = "1 carpeta leída de nuevo";
+"%@ folders read again" = "%@ carpetas leídas de nuevo";
+"Progress" = "Progreso";
+
+/* Mapa del disco */
+"Compare" = "Comparar";
+"Show what grew and shrank since the scan of %@" = "Mostrar qué ha crecido y qué ha encogido desde el análisis del %@";
+"since %@, biggest growth first" = "desde %@, primero lo que más ha crecido";
+"changed %@" = "último cambio %@";
+"Nothing in this folder" = "No hay nada en esta carpeta";
+"It holds no files that Lumen could read." = "No contiene archivos que Lumen haya podido leer.";
+"Filter this folder" = "Filtrar esta carpeta";
+"Inner ring: this folder’s contents. Outer rings: what is inside them. Click a folder to open it." = "Anillo interior: el contenido de esta carpeta. Anillos exteriores: lo que hay dentro. Haz clic en una carpeta para abrirla.";
+"%@ of this folder" = "%@ de esta carpeta";
+"%@ · %@ files" = "%@ · %@ archivos";
+"%@, %@ of this folder" = "%@, %@ de esta carpeta";
+"%lld smaller items" = "%lld elementos más pequeños";
+"By kind of file" = "Por tipo de archivo";
+"New" = "Nuevo";
+"Compared with the earlier scan: %@" = "Respecto al análisis anterior: %@";
+"Opens this folder" = "Abre esta carpeta";
+"%@, %@, contents collapsed, %@" = "%@, %@, contenido contraído, %@";
+
+/* Tipos de archivo y carpetas de dependencias */
+"Video" = "Vídeo";
+"Images" = "Imágenes";
+"Audio" = "Audio";
+"Documents" = "Documentos";
+"Archives" = "Archivos comprimidos";
+"Disk images" = "Imágenes de disco";
+"Code" = "Código";
+"Dependencies" = "Dependencias";
+"Other" = "Otros";
+"JavaScript dependencies" = "Dependencias de JavaScript";
+"CocoaPods dependencies" = "Dependencias de CocoaPods";
+"Carthage dependencies" = "Dependencias de Carthage";
+"Build dependencies" = "Dependencias de compilación";
+"Python environment" = "Entorno de Python";
+"JVM dependencies" = "Dependencias de JVM";
+"Dart dependencies" = "Dependencias de Dart";
+"Package manager cache" = "Caché del gestor de paquetes";
+
+/* Resumen: disco */
+"%@ used" = "%@ en uso";
+"free of %@" = "libres de %@";
+"Used" = "Usado";
+"Purgeable" = "Purgable";
+"Local snapshots and caches macOS clears on demand. Counted as free; striped on the bar." = "Instantáneas locales y cachés que macOS borra cuando hace falta. Cuenta como libre; aparece rayado en la barra.";
+"Empty" = "Vacío";
+"Free since %@" = "Libre desde el %@";
+"Since %@" = "Desde el %@";
+"How free space changed since the first day on record." = "Cómo ha cambiado el espacio libre desde el primer día registrado.";
+"Removed with Lumen" = "Eliminado con Lumen";
+"Removed" = "Eliminado";
+" since %@" = " desde el %@";
+
+/* Resumen: accesos directos */
+"Scan any folder" = "Analiza cualquier carpeta";
+"Nothing scanned yet" = "Aún no hay ningún análisis";
+"Read what changed" = "Lee lo que ha cambiado";
+"Clean Up" = "Limpiar";
+"Caches and builds" = "Cachés y compilaciones";
+"Review before emptying" = "Revísala antes de vaciarla";
+"Scan it" = "Sin analizar";
+"Scanned %@" = "Analizado %@";
+
+/* Resumen: análisis actual y archivos más grandes */
+"Open Map" = "Abrir el mapa";
+"Scanning %@… %@ files so far." = "Analizando %@… %@ archivos hasta ahora.";
+"Nothing scanned yet. Pick a location above to see what fills it." = "Aún no se ha analizado nada. Elige una ubicación arriba para ver qué la llena.";
+"Everything else" = "Todo lo demás";
+"scanned %@" = "analizado %@";
+"%@ since %@" = "%@ desde el %@";
+"%@ since %@  ·  scanned on %lld days" = "%@ desde el %@  ·  %lld días con análisis";
+"Size of the folder by day" = "Tamaño de la carpeta por día";
+"Show %@ in the map" = "Mostrar %@ en el mapa";
+"Largest Files" = "Archivos más grandes";
+"See All" = "Ver todo";
+"Listed once a folder is scanned." = "Aparecerán cuando analices una carpeta.";
+"No files in this scan." = "No hay archivos en este análisis.";
+
+/* Resumen: herramientas */
+"Analyses" = "Herramientas";
+"Run All" = "Ejecutar todas";
+"Run the analyses that have no result yet" = "Ejecutar las herramientas que aún no tienen resultado";
+"Not run yet" = "Aún sin ejecutar";
+"Analyse" = "Buscar";
+"Measuring caches and build files…" = "Midiendo cachés y archivos de compilación…";
+"Caches, build files, finished worktrees, and more that can go." = "Cachés, archivos de compilación, worktrees terminados y más cosas que se pueden eliminar.";
+"Could go. Largest: %@." = "Se pueden eliminar. Lo que más ocupa: %@.";
+"None" = "Ninguno";
+"Compared %@ of %@…" = "Comparados %@ de %@…";
+"Scan a folder first: Lumen compares the files of a scan." = "Analiza antes una carpeta: Lumen compara los archivos de un análisis.";
+"Files of 1 MB or more in %@ with identical contents." = "Archivos de 1 MB o más de %@ con el mismo contenido.";
+"No two files of 1 MB or more in %@ are identical." = "En %@ no hay dos archivos de 1 MB o más que sean idénticos.";
+"1 set" = "1 grupo";
+"%@ sets" = "%@ grupos";
+"In extra copies, across %@ of identical files." = "En copias sobrantes, repartidas en %@ de archivos idénticos.";
+"Measure Apps" = "Medir las apps";
+"Measuring the apps installed…" = "Midiendo las apps instaladas…";
+"The apps installed, and what each one takes." = "Las apps instaladas y lo que ocupa cada una.";
+"No apps found." = "No se han encontrado apps.";
+"1 app" = "1 app";
+"%@ apps" = "%@ apps";
+"In %@. The largest is %@, %@." = "En %@. La más grande es %@, con %@.";
+
+/* Resumen: espacio libre y análisis recientes */
+"Free Space" = "Espacio libre";
+"%lld days on record" = "%lld días registrados";
+"Lumen notes the free space once a day while it is open. The line starts on the second day." = "Lumen anota el espacio libre una vez al día mientras está abierto. La línea empieza el segundo día.";
+"Free" = "Libre";
+"Free space by day" = "Espacio libre por día";
+"Recent Scans" = "Análisis recientes";
+"The folders you scan are kept here, also between launches." = "Las carpetas que analices se guardan aquí, también al cerrar la app.";
+"Open the scan of %@" = "Abrir el análisis de %@";
+"Open the scan of %@. The change is since %@." = "Abrir el análisis de %@. El cambio es desde el %@.";
+
+/* Archivos grandes */
+"The biggest files in %@, wherever they are." = "Los archivos más grandes de %@, estén donde estén.";
+"a scan" = "un análisis";
+"Kind" = "Tipo";
+"All kinds" = "Todos los tipos";
+"Age" = "Antigüedad";
+"Any age" = "Cualquier antigüedad";
+"Unchanged for 6 months" = "Sin cambios en 6 meses";
+"Unchanged for a year" = "Sin cambios en un año";
+"Unchanged for 2 years" = "Sin cambios en 2 años";
+"Lumen lists the largest files of the folder you scan." = "Lumen lista los archivos más grandes de la carpeta que analices.";
+"No files match" = "Ningún archivo coincide";
+"Try another kind or a shorter age." = "Prueba con otro tipo o con menos antigüedad.";
+
+/* Duplicados */
+"Files with identical contents. One copy of each always stays." = "Archivos con el mismo contenido. Siempre se conserva una copia de cada uno.";
+"selected of %@ duplicated" = "seleccionados de %@ duplicados";
+"Select Extra Copies" = "Seleccionar copias sobrantes";
+"Deselect All" = "Anular selección";
+"Selects every copy except the one with the shortest path" = "Selecciona todas las copias menos la de ruta más corta";
+"Look for identical files" = "Busca archivos idénticos";
+"Lumen reads the files of 1 MB or more in %@ that have the same length and compares their contents. Hidden folders, your Library, and app bundles are left out." = "Lumen lee los archivos de 1 MB o más de %@ que tienen el mismo tamaño y compara su contenido. Se dejan fuera las carpetas ocultas, tu Biblioteca y los paquetes de apps.";
+"No duplicates" = "Sin duplicados";
+"No two files of 1 MB or more have the same contents." = "No hay dos archivos de 1 MB o más con el mismo contenido.";
+"Lumen compares the files of the folder you scan." = "Lumen compara los archivos de la carpeta que analices.";
+"Comparing files…" = "Comparando archivos…";
+"%@ of %@" = "%@ de %@";
+"%lld copies · %@ each" = "%lld copias · %@ cada una";
+"What removing every copy but one would free" = "Lo que se liberaría al eliminar todas las copias menos una";
+"One copy always stays" = "Siempre se conserva una copia";
+"Clone" = "Clon";
+"Shares its storage with another copy here. Removing it frees space only once every clone is gone." = "Comparte almacenamiento con otra copia de aquí. Eliminarlo solo libera espacio cuando ya no queda ningún clon.";
+"Move 1 copy to the Bin?" = "¿Trasladar 1 copia a la Papelera?";
+"Move %lld copies to the Bin?" = "¿Trasladar %lld copias a la Papelera?";
+"An identical copy of each one stays where it is. You can put these back from the Bin." = "De cada archivo se queda una copia idéntica donde está. Puedes restaurar estas desde la Papelera.";
+
+/* Limpieza: pantalla */
+"Review what can go. Items move to the Bin, so you can put them back, unless their row says otherwise." = "Revisa lo que se puede eliminar. Los elementos van a la Papelera, así que puedes restaurarlos, salvo que su fila indique lo contrario.";
+"selected of %@" = "seleccionados de %@";
+"Look again" = "Volver a buscar";
+"Remove…" = "Eliminar…";
+"Looking for things to clean up…" = "Buscando qué limpiar…";
+"Nothing to clean up" = "Nada que limpiar";
+"Nothing worth removing was found." = "No se ha encontrado nada que merezca la pena eliminar.";
+"Find build files and old worktrees" = "Busca archivos de compilación y worktrees antiguos";
+"Scan your home folder, or the folder that holds your projects, to list their dependencies, build output, and Git worktrees here." = "Analiza tu carpeta de inicio, o la carpeta donde tienes tus proyectos, para ver aquí sus dependencias, productos de compilación y worktrees de Git.";
+"Select all %@" = "Seleccionar todo en %@";
+"^[%lld item](inflect: true)" = "^[%lld elemento](inflect: true)";
+"Shows the items" = "Muestra los elementos";
+"Hides the items" = "Oculta los elementos";
+"Mixed" = "Mixto";
+"Selected" = "Seleccionado";
+"Not selected" = "No seleccionado";
+"Last change inside: %@" = "Último cambio dentro: %@";
+"Never Suggest This" = "No sugerir nunca";
+
+/* Limpieza: confirmación y resultado */
+"Move %@ to the Bin?" = "¿Trasladar %@ a la Papelera?";
+"Remove %@?" = "¿Eliminar %@?";
+"%@ will be moved. Nothing is deleted until you empty the Bin, and you can put items back from there." = "Se trasladarán %@. No se elimina nada hasta que vacíes la Papelera, y desde ella puedes restaurar los elementos.";
+"%@ in total. Deleted for good, with no way to put them back: %@%@.%@" = "%@ en total. Se eliminan definitivamente, sin posibilidad de restaurarlos: %@%@.%@";
+" and %lld more" = " y %lld más";
+" Everything else moves to the Bin." = " Todo lo demás va a la Papelera.";
+"Dismiss" = "Cerrar";
+"Nothing was removed" = "No se ha eliminado nada";
+"Moved %@ (%@) to the Bin" = "En la Papelera: %@ (%@)";
+"Deleted %@ (%@)" = "Eliminación definitiva: %@ (%@)";
+"Removed %@ (%@)" = "Limpieza hecha: %@ (%@)";
+"Could not remove: %@%@. They may be in use or protected by macOS." = "No se ha podido eliminar: %@%@. Puede que estén en uso o protegidos por macOS.";
+"That space is free now." = "Ese espacio ya está libre.";
+"Empty the Bin to get the space back." = "Vacía la Papelera para recuperar el espacio.";
+"%lld went to the Bin. Empty it to get that space back." = "En la Papelera: %lld. Vacíala para recuperar ese espacio.";
+
+/* Limpieza: categorías */
+"Developer caches" = "Cachés de desarrollo";
+"Downloads and build products that your tools recreate on demand." = "Descargas y productos de compilación que tus herramientas vuelven a crear cuando hacen falta.";
+"Device support files, simulators without a runtime, and archives of past builds." = "Archivos de soporte de dispositivos, simuladores sin runtime y archives de compilaciones anteriores.";
+"Project build artifacts" = "Productos de compilación de proyectos";
+"Dependencies and build output inside projects. Reinstall or rebuild to get them back." = "Dependencias y productos de compilación dentro de los proyectos. Vuelve a instalar o a compilar para recuperarlos.";
+"Git worktrees" = "Worktrees de Git";
+"Extra checkouts of a repository. Review each one: only you know whether it is finished." = "Copias de trabajo adicionales de un repositorio. Revisa cada una: solo tú sabes si está terminada.";
+"Merged branches" = "Ramas fusionadas";
+"Local branches whose commits are already in the main branch. They take no space worth counting." = "Ramas locales cuyos commits ya están en la rama principal. Apenas ocupan espacio.";
+"Images, containers, volumes, and build cache that nothing is using." = "Imágenes, contenedores, volúmenes y caché de compilación que nada está usando.";
+"App caches" = "Cachés de apps";
+"Temporary data apps keep to start faster. Apps rebuild it, sometimes by downloading again." = "Datos temporales que las apps guardan para abrirse más rápido. Las apps los vuelven a generar, a veces descargándolos otra vez.";
+"Logs" = "Registros";
+"Diagnostic history written by apps. Nothing depends on it." = "Historial de diagnóstico que escriben las apps. Nada depende de él.";
+"Local snapshots" = "Instantáneas locales";
+"Time Machine keeps these to restore recent versions. macOS removes them itself when space runs low." = "Time Machine las guarda para restaurar versiones recientes. macOS las elimina por su cuenta cuando queda poco espacio.";
+"Bin" = "Papelera";
+"What you already moved to the Bin still takes space until it is emptied." = "Lo que ya has trasladado a la Papelera sigue ocupando espacio hasta que se vacía.";
+
+/* Limpieza: cachés de desarrollo */
+"Xcode DerivedData" = "DerivedData de Xcode";
+"Build products and indexes. Xcode rebuilds them." = "Productos de compilación e índices. Xcode los vuelve a generar.";
+"Xcode caches" = "Cachés de Xcode";
+"Xcode recreates them when it next opens." = "Xcode las vuelve a crear la próxima vez que se abre.";
+"Simulator caches" = "Cachés del simulador";
+"Shared caches for the iOS simulators." = "Cachés compartidas de los simuladores de iOS.";
+"Swift Package Manager cache" = "Caché de Swift Package Manager";
+"Downloaded package repositories." = "Repositorios de paquetes descargados.";
+"CocoaPods cache" = "Caché de CocoaPods";
+"Downloaded pods." = "Pods descargados.";
+"Carthage cache" = "Caché de Carthage";
+"Downloaded dependencies and build products." = "Dependencias descargadas y productos de compilación.";
+"Homebrew downloads" = "Descargas de Homebrew";
+"Installers for packages that are already installed." = "Instaladores de paquetes que ya están instalados.";
+"npm cache" = "Caché de npm";
+"Downloaded packages." = "Paquetes descargados.";
+"Yarn cache" = "Caché de Yarn";
+"pnpm store" = "Almacén de pnpm";
+"Downloaded packages. Projects keep their own linked copies." = "Paquetes descargados. Los proyectos conservan sus propias copias enlazadas.";
+"Bun cache" = "Caché de Bun";
+"Deno cache" = "Caché de Deno";
+"Downloaded modules." = "Módulos descargados.";
+"Playwright browsers" = "Navegadores de Playwright";
+"Browsers downloaded for tests." = "Navegadores descargados para las pruebas.";
+"pip cache" = "Caché de pip";
+"uv cache" = "Caché de uv";
+"Downloaded packages and built wheels." = "Paquetes descargados y wheels compilados.";
+"Poetry cache" = "Caché de Poetry";
+"Gradle caches" = "Cachés de Gradle";
+"Downloaded dependencies and build cache." = "Dependencias descargadas y caché de compilación.";
+"Maven repository" = "Repositorio de Maven";
+"Downloaded dependencies." = "Dependencias descargadas.";
+"Cargo registry cache" = "Caché del registro de Cargo";
+"Downloaded crates." = "Crates descargados.";
+"Cargo registry sources" = "Fuentes del registro de Cargo";
+"Unpacked crates." = "Crates descomprimidos.";
+"Go build cache" = "Caché de compilación de Go";
+"Compiled packages." = "Paquetes compilados.";
+"Dart pub cache" = "Caché de pub de Dart";
+"JetBrains caches" = "Cachés de JetBrains";
+"IDE indexes. Projects are indexed again when opened." = "Índices de los IDE. Los proyectos se vuelven a indexar al abrirlos.";
+
+/* Limpieza: Xcode */
+"%@ · copied again when a device with this system connects" = "%@ · se vuelve a copiar al conectar un dispositivo con este sistema";
+"Newest" = "El más reciente";
+"The most recent system Xcode has support files for." = "El sistema más reciente para el que Xcode tiene archivos de soporte.";
+"Archive · %@" = "Archive · %@";
+"Not recreated" = "No se vuelve a crear";
+"An archive holds the debug symbols of a build you may have shipped. They are needed to read its crash reports." = "Un archive contiene los símbolos de depuración de una compilación que quizá hayas publicado. Hacen falta para leer sus informes de fallos.";
+"Simulator · %@ is no longer installed" = "Simulador · %@ ya no está instalado";
+"Deleted for good" = "Eliminación definitiva";
+"This does not go through the Bin, so it cannot be put back." = "No pasa por la Papelera, así que no se puede restaurar.";
+
+/* Limpieza: proyectos, worktrees y ramas de Git */
+"Build output" = "Productos de compilación";
+"Tool cache" = "Caché de herramientas";
+"Not ignored by Git" = "Git no la ignora";
+"Git does not ignore this folder, so it may be part of the project." = "Git no ignora esta carpeta, así que puede formar parte del proyecto.";
+"Unconfirmed" = "Sin verificar";
+"Folders with this name are sometimes kept in the project, and Git could not confirm that this one is build output." = "Las carpetas con este nombre a veces forman parte del proyecto, y Git no ha podido confirmar que esta sea un producto de compilación.";
+"Used this week" = "Usado esta semana";
+"This project changed in the last 7 days." = "Este proyecto ha cambiado en los últimos 7 días.";
+"No branch" = "Sin rama";
+"Repository missing" = "Falta el repositorio";
+"The repository this worktree belonged to no longer exists, so Git cannot use it." = "El repositorio al que pertenecía este worktree ya no existe, así que Git no puede usarlo.";
+"Last commit %@: %@" = "Último commit %@: %@";
+"Not checked" = "Sin comprobar";
+"Git could not be asked whether this worktree has uncommitted changes." = "No se ha podido preguntar a Git si este worktree tiene cambios sin confirmar.";
+"Locked" = "Bloqueado";
+"Someone locked this worktree to keep it from being removed." = "Alguien bloqueó este worktree para evitar que se elimine.";
+"%lld uncommitted" = "%lld sin confirmar";
+"Changed or new files that are not committed exist only in this folder." = "Los archivos nuevos o modificados que no están confirmados solo existen en esta carpeta.";
+"Nothing uncommitted" = "Nada sin confirmar";
+"Every tracked change is committed, and commits stay in the repository. Files Git ignores, such as .env, are not checked." = "Todos los cambios con seguimiento están confirmados, y los commits se quedan en el repositorio. Los archivos que Git ignora, como .env, no se comprueban.";
+"%lld %@ on no branch" = "%lld %@ sin rama";
+"commit" = "commit";
+"commits" = "commits";
+"This worktree has no branch, and these commits are reachable only through it. Git discards them some time after it is removed." = "Este worktree no tiene rama, y solo se llega a estos commits a través de él. Git los descarta un tiempo después de eliminarlo.";
+"Merged into %@" = "Fusionada en %@";
+"Every commit here is already part of %@." = "Todos los commits de aquí ya forman parte de %@.";
+"Remote branch deleted" = "Rama remota eliminada";
+"The branch was pushed and later deleted on the remote, which usually means its pull request was merged." = "La rama se envió al remoto y después se eliminó allí, lo que suele indicar que su pull request se fusionó.";
+"%lld not pushed" = "%lld sin enviar";
+"These commits are on no remote. They stay in the local repository if the worktree is removed." = "Estos commits no están en ningún remoto. Se quedan en el repositorio local si se elimina el worktree.";
+"Every commit is in %@" = "Todos sus commits están en %@";
+
+/* Limpieza: Docker, cachés de apps, instantáneas y Papelera */
+"Unused images" = "Imágenes sin usar";
+"Images no container uses. Docker pulls or builds them again when needed." = "Imágenes que no usa ningún contenedor. Docker las vuelve a descargar o a compilar cuando hacen falta.";
+"Stopped containers" = "Contenedores detenidos";
+"Containers that are not running, with anything written inside them." = "Contenedores que no están en marcha, con todo lo que se haya escrito dentro.";
+"Unused volumes" = "Volúmenes sin usar";
+"Volumes no container uses." = "Volúmenes que no usa ningún contenedor.";
+"Build cache" = "Caché de compilación";
+"Layers kept to make the next build faster." = "Capas que se guardan para acelerar la siguiente compilación.";
+"May hold data" = "Puede contener datos";
+"Databases and files written inside are deleted with it." = "Las bases de datos y los archivos escritos dentro también se eliminan.";
+"App is open" = "La app está abierta";
+"Quit the app before removing its cache." = "Sal de la app antes de eliminar su caché.";
+"Snapshot from %@" = "Instantánea del %@";
+"macOS does not report how much space a snapshot holds." = "macOS no indica cuánto espacio ocupa una instantánea.";
+"1 item in the Bin" = "1 elemento en la Papelera";
+"%lld items in the Bin" = "%lld elementos en la Papelera";
+"Emptying the Bin deletes them." = "Al vaciar la Papelera se eliminan.";
+
+/* Apps */
+"Remove an app together with what it left in your Library." = "Elimina una app junto con lo que ha dejado en tu Biblioteca.";
+"%lld apps · %@" = "%lld apps · %@";
+"Sort by" = "Ordenar por";
+"Least recently used" = "Uso menos reciente";
+"Name" = "Nombre";
+"List the apps again" = "Volver a listar las apps";
+"Filter apps" = "Filtrar apps";
+"Measuring apps…" = "Midiendo las apps…";
+"No apps found" = "No se han encontrado apps";
+"Version %@" = "Versión %@";
+"Used %@" = "Último uso: %@";
+"No record of use" = "Sin registro de uso";
+"Hides what it left behind" = "Oculta lo que ha dejado";
+"Shows what it left behind" = "Muestra lo que ha dejado";
+"Looking in your Library…" = "Buscando en tu Biblioteca…";
+"Nothing of this app was found in your Library." = "No se ha encontrado nada de esta app en tu Biblioteca.";
+"~/Library/%@" = "~/Library/%@";
+"Matched by name" = "Coincide por nombre";
+"Found by the app's name, not its identifier. Check it belongs to this app before selecting it." = "Encontrado por el nombre de la app, no por su identificador. Comprueba que es de esta app antes de seleccionarlo.";
+"Uninstall…" = "Desinstalar…";
+"Quit %@ before uninstalling it." = "Sal de %@ antes de desinstalarla.";
+"Frees %@ once the Bin is emptied." = "Libera %@ cuando se vacíe la Papelera.";
+"Uninstall %@?" = "¿Desinstalar %@?";
+"The app and %@ it left behind, %@ in all, move to the Bin. You can put them back from there." = "La app y %@ que dejó, %@ en total, se trasladan a la Papelera. Puedes restaurarlos desde allí.";
+
+/* Barra de menús y aviso de poco espacio */
+"Open LumenDisk" = "Abrir LumenDisk";
+"Settings…" = "Ajustes…";
+"Quit" = "Salir";
+"%@ is running low on space" = "Queda poco espacio en %@";
+"%@ free. Open LumenDisk to see what can go." = "%@ libres. Abre LumenDisk para ver qué se puede eliminar.";
+
+/* Ajustes */
+"General" = "General";
+"Scans" = "Análisis";
+"Keep the scan on screen up to date" = "Mantener actualizado el análisis en pantalla";
+"While LumenDisk is in front, it reads again the folders macOS reports as changed, a few seconds after they change." = "Mientras LumenDisk está en primer plano, vuelve a leer las carpetas que macOS indica como modificadas, unos segundos después de que cambien.";
+"Menu bar" = "Barra de menús";
+"Show free space in the menu bar" = "Mostrar el espacio libre en la barra de menús";
+"LumenDisk keeps running when its window is closed while this is on." = "Con esta opción activada, LumenDisk sigue abierto al cerrar su ventana.";
+"Open LumenDisk at login" = "Abrir LumenDisk al iniciar sesión";
+"macOS did not accept the change: %@" = "macOS no ha aceptado el cambio: %@";
+"Low space warning" = "Aviso de poco espacio";
+"Warn me when free space falls below" = "Avisarme cuando el espacio libre baje de";
+"Never" = "Nunca";
+"%lld GB" = "%lld GB";
+"Checked once a minute while LumenDisk is running." = "Se comprueba una vez por minuto mientras LumenDisk está abierto.";
+"Delete caches and logs immediately" = "Eliminar cachés y registros inmediatamente";
+"Developer caches, app caches, and logs are recreated on demand. Deleting them outright frees the space at once instead of when the Bin is emptied, and cannot be undone. Everything else still goes to the Bin." = "Las cachés de desarrollo, las cachés de apps y los registros se vuelven a crear cuando hacen falta. Eliminarlos directamente libera el espacio al momento, en vez de al vaciar la Papelera, y no se puede deshacer. Todo lo demás sigue yendo a la Papelera.";
+"Never suggested" = "Nunca se sugieren";
+"Nothing. Right-click a row in Cleanup and choose “Never Suggest This” to add it here." = "Nada. Haz clic con el botón derecho en una fila de Limpieza y elige “No sugerir nunca” para añadirla aquí.";
+"Allow Again" = "Volver a permitir";
+"Suggest this again" = "Volver a sugerirlo";
+"Add Folder…" = "Añadir carpeta…";
+"Choose a folder Cleanup should never suggest" = "Elige una carpeta que Limpieza no deba sugerir nunca";
+"Exclude" = "Excluir";
+
+/* Errores */
+"Scan failed" = "El análisis ha fallado";
+"Lumen couldn’t read %@." = "Lumen no ha podido leer %@.";
+"The earlier scan could not be read" = "No se ha podido leer el análisis anterior";
+"Scan again to start a new comparison." = "Vuelve a analizar para empezar una comparación nueva.";
+"Couldn’t move “%@” to the Bin" = "No se ha podido trasladar “%@” a la Papelera";
+"Some files changed since they were compared" = "Algunos archivos han cambiado desde que se compararon";
+"%lld of %lld copies were left where they are, because a file of their group is no longer the one Lumen read. Look for duplicates again to compare them as they are now." = "%lld de %lld copias se han dejado donde están, porque algún archivo de su grupo ya no es el que leyó Lumen. Vuelve a buscar duplicados para compararlos tal como están ahora.";
+"Some copies could not be moved" = "Algunas copias no se han podido trasladar";
+"%lld of %lld are still in place. They may be in use or protected by macOS." = "%lld de %lld siguen en su sitio. Puede que estén en uso o protegidas por macOS.";
+"Couldn’t remove everything" = "No se ha podido eliminar todo";
+"Still in place: %@. They may be in use or protected by macOS." = "Siguen en su sitio: %@. Puede que estén en uso o protegidos por macOS.";
