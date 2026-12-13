@@ -30,16 +30,23 @@ fi
 read -rs "p12_password?Password of ${p12_path:t}: "
 print
 # The certificate must open with that password and hold a Developer ID Application identity.
-identity="$(openssl pkcs12 -in "$p12_path" -nokeys -passin fd:3 3<<<"$p12_password" 2>/dev/null \
-    | sed -n 's/^subject=.*CN *= *\(Developer ID Application: [^,/]*\).*/\1/p' | head -n 1)"
-if [[ -z "$identity" ]]; then
-    identity="$(openssl pkcs12 -legacy -in "$p12_path" -nokeys -passin fd:3 3<<<"$p12_password" 2>/dev/null \
-        | sed -n 's/^subject=.*CN *= *\(Developer ID Application: [^,/]*\).*/\1/p' | head -n 1)"
+# Keychain exports use old encryption, which OpenSSL 3 reads only with -legacy; LibreSSL
+# reads it as is. Failures are not fatal here: the check below explains them.
+certificate_identity() {
+    local subjects
+    subjects="$(openssl pkcs12 "$@" -in "$p12_path" -nokeys -passin fd:3 3<<<"$p12_password" 2>/dev/null)" || return 0
+    print -r -- "$subjects" | sed -n 's/^subject=.*CN *= *\(Developer ID Application: [^,/]*\).*/\1/p' | head -n 1
+}
+identity="$(certificate_identity)"
+[[ -n "$identity" ]] || identity="$(certificate_identity -legacy)"
+if [[ -z "$identity" && -x /usr/bin/openssl ]]; then
+    identity="$(PATH="/usr/bin:$PATH" certificate_identity)"
 fi
 if [[ -z "$identity" ]]; then
-    print -u2 "The password is wrong, or ${p12_path:t} holds no Developer ID Application certificate."
+    print -u2 "Could not open ${p12_path:t}: the password is wrong, or it holds no Developer ID Application certificate."
     exit 1
 fi
+print "Certificate: $identity"
 
 read -r "issuer_id?App Store Connect issuer id: "
 if [[ ! "$issuer_id" =~ '^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$' ]]; then
