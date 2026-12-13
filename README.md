@@ -90,7 +90,7 @@ Open `Package.swift` in Xcode, select the `LumenDisk` scheme, and press Run.
 open .build/LumenDisk.app
 ```
 
-The script creates an ad-hoc signed app at `.build/LumenDisk.app`. Pass `debug` to package a debug build.
+The script creates an ad-hoc signed app at `.build/LumenDisk.app`. Pass `debug` to package a debug build. `LUMEN_UNIVERSAL=1` builds for Apple silicon and Intel, and `LUMEN_VERSION` (such as `v0.2.0`) and `LUMEN_BUILD_NUMBER` replace the versions in `Support/Info.plist`.
 It automatically uses a full Xcode installation from `/Applications` when `xcode-select` is pointed at the standalone Command Line Tools. You can override the selection with `DEVELOPER_DIR`.
 
 Quit a running copy before rebuilding: the script replaces the app's executable in place.
@@ -98,12 +98,31 @@ Quit a running copy before rebuilding: the script replaces the app's executable 
 An ad-hoc signature is enough to run the app on the Mac that built it. To give it to someone else, sign it with a Developer ID and have Apple notarise it:
 
 ```sh
-LUMEN_SIGN_IDENTITY="Developer ID Application: Name (TEAMID)" \
-LUMEN_NOTARY_PROFILE=lumen \
+LUMEN_SIGN_IDENTITY="Developer ID Application: Daniel Villalobos (C37X783MLM)" \
+LUMEN_NOTARY_PROFILE=refract-notary \
 ./scripts/build-app.sh
 ```
 
-`LUMEN_SIGN_IDENTITY` signs with the hardened runtime and a timestamp. `LUMEN_NOTARY_PROFILE` names a profile saved with `xcrun notarytool store-credentials`; with it the script submits the app, waits, staples the ticket, and leaves `.build/LumenDisk.zip` ready to hand out. This path has not been run yet: it needs a Developer ID certificate.
+`LUMEN_SIGN_IDENTITY` signs with the hardened runtime and a timestamp. `LUMEN_NOTARY_PROFILE` names a profile saved with `xcrun notarytool store-credentials` (or, as in CI, `LUMEN_NOTARY_KEY_PATH`, `LUMEN_NOTARY_KEY_ID`, and `LUMEN_NOTARY_ISSUER` give an App Store Connect API key); with it the script submits the app, waits, staples the ticket, and leaves `.build/LumenDisk.zip` ready to hand out: unzip it on any Mac with macOS 15 or later and move `LumenDisk.app` to Applications, and Gatekeeper opens it without warnings. The notary profile is the one already saved in this Mac's keychain for the same Apple team.
+
+## Releases
+
+Pushing a version tag publishes a release on GitHub, signed and notarised:
+
+```sh
+git tag v0.2.0
+git push origin v0.2.0
+```
+
+`.github/workflows/release.yml` runs the tests, builds a universal app (Apple silicon and Intel) with the tag as its version and the run number as its build, signs it with the Developer ID, has Apple notarise it with an App Store Connect API key, staples the ticket, checks the unpacked zip with Gatekeeper, and attaches `LumenDisk-<version>.zip` and its SHA-256 to the release. An existing tag can be released again by hand from Actions, which replaces its files.
+
+The workflow needs six repository secrets, the same ones Refract uses. GitHub never hands a secret back, so they are set again from the original files, once:
+
+```sh
+./scripts/set-release-secrets.sh path/to/DeveloperID.p12 path/to/AuthKey_<key id>.p8
+```
+
+It asks for the `.p12`'s password and the App Store Connect issuer id, reads the identity from the certificate and the key id from the key's file name, and saves them with `gh secret set`. A run with a secret missing fails instead of publishing an unsigned app.
 
 The app icon is `Support/AppIcon.icns`, which the script copies into the bundle: a black disk cropped by a yellow tile, and a white square, lit from above as system icons are. It is drawn by code; to change it, edit `scripts/make-icon.swift` and run:
 
@@ -169,7 +188,7 @@ Apps are matched to their leftovers by bundle identifier. Folders that only matc
 
 ## Next milestones
 
-1. Sign with a Developer ID and notarise a build, and decide how updates reach people.
+1. Decide how updates reach people (builds are signed with a Developer ID and notarised; see above).
 2. Decide what a scan does with cloud folders that are not downloaded. Listing one asks its provider to fetch the listing; `setiopolicy_np` can turn that off for the scan's threads, at the price of counting those folders as unreadable. It needs testing on a Mac with iCloud Drive, OneDrive, or Dropbox.
 3. Make an update cost what changed, not the size of the folders it changed in: a folder of 100,000 entries is listed again whole for one new file.
 4. Read folders whose path is longer than 1,024 bytes, which are now counted as unreadable.
